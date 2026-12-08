@@ -1,4 +1,8 @@
-# RPG Campaign Manager
+# rpg-campaign-manager
+
+Tabletop RPG campaign manager: Spring Boot REST API with JWT and roles, React SPA. University project.
+
+`web` · `Java` `Spring Boot` `React` · [bok1c4.com](https://bok1c4.com/#work)
 
 Završni projekat iz kursa **Internet softverske arhitekture** (Univerzitet Singidunum).
 
